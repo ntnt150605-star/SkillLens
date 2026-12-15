@@ -1,0 +1,9 @@
+# Keep local imports and credentials out of this public demo.
+*.csv
+*.xlsx
+*.xls
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
